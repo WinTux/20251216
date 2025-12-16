@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppMaui.MainPage"
+             Title="Calqulum"
+             BackgroundColor="#000000">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+
+        <!-- Pantalla -->
+        <Entry x:Name="Display"
+               Text="0"
+               FontSize="52"
+               HeightRequest="100"
+               HorizontalTextAlignment="Start"
+               IsReadOnly="True"
+               BackgroundColor="#000000"
+               TextColor="White"/>
+
+        <!-- Botones -->
+        <Grid RowSpacing="15" ColumnSpacing="15">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="90"/>
+                <RowDefinition Height="90"/>
+                <RowDefinition Height="90"/>
+                <RowDefinition Height="90"/>
+                <RowDefinition Height="90"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Fila 1 -->
+            <Button Text="7" FontSize="30" Grid.Row="0" Grid.Column="0" Clicked="OnNumberClicked"/>
+            <Button Text="8" FontSize="30" Grid.Row="0" Grid.Column="1" Clicked="OnNumberClicked"/>
+            <Button Text="9" FontSize="30" Grid.Row="0" Grid.Column="2" Clicked="OnNumberClicked"/>
+            <Button Text="÷" FontSize="30" Grid.Row="0" Grid.Column="3"
+                    BackgroundColor="#FF9500" Clicked="OnOperatorClicked"/>
+
+            <!-- Fila 2 -->
+            <Button Text="4" FontSize="30" Grid.Row="1" Grid.Column="0" Clicked="OnNumberClicked"/>
+            <Button Text="5" FontSize="30" Grid.Row="1" Grid.Column="1" Clicked="OnNumberClicked"/>
+            <Button Text="6" FontSize="30" Grid.Row="1" Grid.Column="2" Clicked="OnNumberClicked"/>
+            <Button Text="×" FontSize="30" Grid.Row="1" Grid.Column="3"
+                    BackgroundColor="#FF9500" Clicked="OnOperatorClicked"/>
+
+            <!-- Fila 3 -->
+            <Button Text="1" FontSize="30" Grid.Row="2" Grid.Column="0" Clicked="OnNumberClicked"/>
+            <Button Text="2" FontSize="30" Grid.Row="2" Grid.Column="1" Clicked="OnNumberClicked"/>
+            <Button Text="3" FontSize="30" Grid.Row="2" Grid.Column="2" Clicked="OnNumberClicked"/>
+            <Button Text="−" FontSize="30" Grid.Row="2" Grid.Column="3"
+                    BackgroundColor="#FF9500" Clicked="OnOperatorClicked"/>
+
+            <!-- Fila 4 -->
+            <Button Text="0" FontSize="30" Grid.Row="3" Grid.Column="0"
+                    Grid.ColumnSpan="2" Clicked="OnNumberClicked"/>
+            <Button Text="." FontSize="30" Grid.Row="3" Grid.Column="2"
+                    Clicked="OnNumberClicked"/>
+            <Button Text="+" FontSize="30" Grid.Row="3" Grid.Column="3"
+                    BackgroundColor="#FF9500" Clicked="OnOperatorClicked"/>
+
+            <!-- Fila 5 -->
+            <Button Text="C" FontSize="28" Grid.Row="4" Grid.Column="0"
+                    BackgroundColor="#FF3B30" Clicked="OnClearClicked"/>
+            <Button Text="=" FontSize="32" Grid.Row="4" Grid.Column="1"
+                    Grid.ColumnSpan="3" BackgroundColor="#34C759"
+                    Clicked="OnEqualsClicked"/>
+
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
